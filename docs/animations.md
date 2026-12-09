@@ -1,0 +1,31 @@
+# Animations
+
+Principe : sobres, utiles, jamais bloquantes. Tout est coupé si l'utilisateur demande moins de mouvement.
+
+| Animation | Où | Comment | Détail |
+| --- | --- | --- | --- |
+| Mot qui change | `app.js` | Liste `WORDS`, un `<span>` entre par le bas, l'ancien sort par le haut, la boîte de sélection s'adapte à la largeur du mot | Toutes les 2,8 s, transition 0,65 s en `cubic-bezier(.7,0,.2,1)`, largeur en 0,55 s. Démarre une fois les polices chargées |
+| Défilement doux | `app.js` | Lenis, `duration: 1.1`. Les ancres `#…` passent par `lenis.scrollTo` | Absent si `prefers-reduced-motion` |
+| Transition blanc → noir | `app.js`, `styles.css` | Variable `--p` (0 à 1) calculée au scroll sur la scène des projets ; le fond est `color-mix(var(--dark) p%, var(--bg))` ; le logo et le bouton s'inversent avec la même variable | `p = clamp((vh*.95 - top) / (vh*.5), 0, 1)` |
+| Apparition des éléments | `styles.css` | Keyframes `enter` (opacité et échelle de .6 à 1), délais échelonnés par `--e` | 0,07 s entre éléments |
+| Flottement | `styles.css` | `bob` (montée de 8 px, 6 à 8 s, aller-retour) pour puces, bulles et mockup ; `drift` pour les curseurs | Décalage par `--dl` pour désynchroniser |
+| Parallaxe de souris | `app.js`, `styles.css` | Variables `--px`, `--py` (-0,5 à 0,5) sur le hero, appliquées en `translate` multipliées par `--k` propre à chaque élément | Transition 0,8 s |
+| Grille de fond | `styles.css` | `gridmove`, 22 s, aller-retour linéaire, 60 px | |
+| Placement des éléments flottants | `hero.js` | Calcule la place du contenu (`core`, avatar), pousse chaque élément hors des zones occupées (`settle`, 60 itérations max) et le garde dans le cadre | Recalculé au redimensionnement |
+| Curseurs qui cliquent | `hero.css`, `hero.js` | Classe `clk` : le curseur se contracte (`clk`), l'étiquette rebondit (`clkb`), une onde (`rip`) part du pointeur | 0,38 s et 0,5 s |
+| Interrupteur « Mode IA » | `styles.css` | `swk` (curseur) et `swbg` (couleur), cycle de 6 s | |
+| Mockup mobile | `styles.css` | `rowhl` (ligne mise en surbrillance), `headbob`, `blink` pour le petit personnage | |
+| Timeline « Découvrir → Livrer » | `method.js`, `method.css` | SVG : une tête (`head`) parcourt la branche, le test, la fusion et la livraison via `getPointAtLength` ; easing cubique in-out ; la pastille et les nœuds changent d'état | Se met en pause quand la section n'est pas visible (`visible`, `gate`), reprend là où elle s'est arrêtée |
+| Ouverture d'une étude | `styles.css` | `ovin` : fondu et montée de 16 px | |
+| Bouton | `styles.css` | `.pill:active { transform: scale(.96) }` | |
+| Vidéo Logiss | `logiss.js` | `<video muted loop playsinline autoplay controls>` | Voir [etude-logiss.md](etude-logiss.md) |
+
+## Réduction de mouvement
+
+- CSS : `@media (prefers-reduced-motion: reduce)` neutralise `animation` et `transition` partout et remet `scroll-behavior: auto`.
+- JS : `RM = matchMedia('(prefers-reduced-motion:reduce)').matches` empêche Lenis, le `setInterval` du mot qui change et la timeline.
+
+## Pistes non faites
+
+- Mesurer la fluidité sur mobile bas de gamme.
+- Réduire encore le coût du recalcul de placement du hero au redimensionnement.
