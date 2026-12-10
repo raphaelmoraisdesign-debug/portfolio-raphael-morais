@@ -81,6 +81,10 @@ Statuts : **Acté** (décidé par Raphaël ou imposé par une règle), **Fait** 
 | Lien LinkedIn réel ajouté (sans paramètres de suivi), ouvert dans un nouvel onglet | Fait |
 | Contrôle automatisé axe-core : 4 constats avant, 0 après (bureau, mobile, thème sombre) ; aucun débordement à 320 px | Vérifié |
 
+### Mise en ligne du 10 décembre 2026
+
+Mise en production de la version locale (Logiss en première carte, lien LinkedIn, accessibilité corrigée, bouton discret pour figer les animations, positionnement Product Builder, parcours 5 Degrés). Déploiement `dpl_B79pgQLc…`, fichiers vérifiés par sha. Détails et pièges (retour arrière qui fige l'alias, `request_promote`, `corrections.js` pour le niveau RGAA AA) dans [deploiement.md](deploiement.md). Décision prise par Raphaël : « met en ligne ».
+
 ## Ouvert
 
 1. Synchroniser le code local avec la version en ligne, puis le pousser dans ce dépôt (et corriger « 10 études » en « 11 »).
