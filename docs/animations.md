@@ -37,3 +37,12 @@ Principe : sobres, utiles, jamais bloquantes. Tout est coupé si l'utilisateur d
 - Bouton discret en bas à droite (44 × 44 px) ; `aria-pressed`, annonce vocale « Animations figées / reprises ».
 - Figé : plus d'animation CSS, boucle du hero arrêtée, mot rotatif immobile, frise de méthode à l'état final, vidéos en pause.
 - Hero « piste A » : avatar, mockup Voxaly, trois curseurs ; le reste a été retiré pour réduire le bruit.
+
+## Curseurs du hero : rôles qui changent, avec glitch (10 décembre 2026)
+
+- Demande de Raphaël : les trois curseurs ne montrent plus des compétences fixes mais des rôles qui changent toutes les 30 secondes, avec un effet de glitch.
+- `glitch.js` : six rôles (Product Builder, UX Researcher, UI Designer, UX Designer, Product Designer, IA). Au départ : UX Researcher, UI Designer, Product Builder. Les trois curseurs avancent d'un rôle à chaque période, décalés de 260 ms, et ne montrent jamais le même rôle en même temps.
+- Glitch d'environ 0,5 s : le texte se brouille en caractères aléatoires puis se recompose, avec tremblement, tranches découpées et décalage cyan / magenta.
+- Largeur fixée pendant l'effet pour éviter les sauts, puis largeur des curseurs remise à jour pour le placement du hero.
+- Respecte le bouton pour figer : rien ne change tant que le mouvement est figé ; l'onglet caché ne change pas non plus.
+- Libellé « IA » seul à confirmer (alternative proposée : « Designer IA »).
