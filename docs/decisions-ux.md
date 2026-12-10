@@ -37,3 +37,11 @@
 ## Contenu
 
 - Version anglaise : pas encore faite.
+
+
+## Accessibilité et parcours (décembre 2026)
+
+- Niveau RGAA affiché : AA.
+- Parcours : 5 Degrés en ligne principale, avec Bpifrance et BNP Personal Finance en sous-lignes « mission pour le compte de 5 Degrés » ; une phrase explique le chevauchement des périodes.
+- Clavier : lien d'évitement, cartes avec un vrai bouton « Lire l'étude de cas », fenêtre d'étude avec focus piégé, fond inerte, retour du focus, ← → pour passer d'une étude à l'autre, Échap pour fermer.
+- Coordonnées : « Parlons-en » et l'e-mail sont de vrais liens mailto.

@@ -29,3 +29,11 @@ Principe : sobres, utiles, jamais bloquantes. Tout est coupé si l'utilisateur d
 
 - Mesurer la fluidité sur mobile bas de gamme.
 - Réduire encore le coût du recalcul de placement du hero au redimensionnement.
+
+
+## Mouvement figeable (décembre 2026)
+
+- `window.Motion` (a11y.js) : `frozen()`, `subscribe()`, `whenPlaying()`, `set()`. État dans `localStorage` (`motion`), par défaut égal à `prefers-reduced-motion`.
+- Bouton discret en bas à droite (44 × 44 px) ; `aria-pressed`, annonce vocale « Animations figées / reprises ».
+- Figé : plus d'animation CSS, boucle du hero arrêtée, mot rotatif immobile, frise de méthode à l'état final, vidéos en pause.
+- Hero « piste A » : avatar, mockup Voxaly, trois curseurs ; le reste a été retiré pour réduire le bruit.
