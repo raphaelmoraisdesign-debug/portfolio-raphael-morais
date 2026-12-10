@@ -77,6 +77,8 @@ Statuts : **Acté** (décidé par Raphaël ou imposé par une règle), **Fait** 
 | Accessibilité : lien d'évitement, focus visible, cartes en vrais boutons, fenêtre d'étude avec focus piégé et fond inerte, flèches ← → entre études, contrastes revus, titres hiérarchisés, plus de `aria-label` interdit sur les titres animés, cibles tactiles de 44 px | Fait |
 | Hero « piste A » : suppression des puces d'outils, du mode IA, des bulles, du wireframe et du code ; il reste l'avatar, le mockup Voxaly et trois curseurs, plus un bouton « Voir les projets » | Fait |
 | Positionnement : Product Designer senior & Product Builder | Fait |
+| Logiss passe en première position des études (demande de Raphaël) ; bouton de contact « Un produit complexe à clarifier ? » conservé | Fait |
+| Lien LinkedIn réel ajouté (sans paramètres de suivi), ouvert dans un nouvel onglet | Fait |
 | Contrôle automatisé axe-core : 4 constats avant, 0 après (bureau, mobile, thème sombre) ; aucun débordement à 320 px | Vérifié |
 
 ## Ouvert
@@ -85,6 +87,5 @@ Statuts : **Acté** (décidé par Raphaël ou imposé par une règle), **Fait** 
 2. Décider du sort du code Lovable présent à la racine de ce dépôt.
 3. Obtenir de Raphaël : logo Claude Code, vrais enregistrements d'écran de Logiss, confirmation de « construit avec Claude Code » et des prénoms de démonstration.
 4. Version anglaise, relecture, tests Safari.
-5. Lien LinkedIn (affiché en texte, URL à fournir).
 6. Héberger localement les images des études (dépendance au domaine de l'ancien site), Open Graph, favicon, robots, sitemap, SRI de Lenis.
-7. Ordre des projets et formulation du bouton de contact pour le positionnement Product Builder.
+5. Héberger localement les images des études, Open Graph, favicon, robots, sitemap, SRI de Lenis (voir point 6).
