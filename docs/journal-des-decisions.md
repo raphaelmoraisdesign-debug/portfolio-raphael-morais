@@ -93,3 +93,7 @@ Mise en production de la version locale (Logiss en première carte, lien LinkedI
 4. Version anglaise, relecture, tests Safari.
 6. Héberger localement les images des études (dépendance au domaine de l'ancien site), Open Graph, favicon, robots, sitemap, SRI de Lenis.
 5. Héberger localement les images des études, Open Graph, favicon, robots, sitemap, SRI de Lenis (voir point 6).
+
+## Échelle typographique (15 décembre 2026)
+
+Demande de Raphaël : harmoniser les typographies et les tailles pour limiter les variantes. Cible : le CSS du portfolio, échelle serrée. Résultat : 10 tailles nommées (voir [decisions-design.md](decisions-design.md)), à valider une fois vue en ligne.
